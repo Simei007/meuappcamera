@@ -1,0 +1,7 @@
+# Pastas que não devem ir pro Git
+.buildozer/
+bin/
+venv/
+__pycache__/
+*.pyc
+*.apk
